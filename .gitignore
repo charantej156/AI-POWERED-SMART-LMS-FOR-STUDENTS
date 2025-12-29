@@ -18,6 +18,12 @@ bin/
 *.log
 *.out
 
+# Config and Secrets
+.env
+application.yml
+application.properties
+**/target/
+
 # Angular / Node
 node_modules/
 dist/
