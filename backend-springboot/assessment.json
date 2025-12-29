@@ -1,0 +1,31 @@
+{
+    "title": "Re-test Assessment - Verified",
+    "description": "Assessment for verification of instant grading.",
+    "courseId": 1,
+    "type": "QUIZ",
+    "dueDate": "2025-12-31T23:59:59",
+    "questions": [
+        {
+            "text": "What is the size of int in Java?",
+            "type": "MCQ",
+            "options": [
+                {
+                    "text": "4 bytes",
+                    "isCorrect": true
+                },
+                {
+                    "text": "2 bytes",
+                    "isCorrect": false
+                },
+                {
+                    "text": "8 bytes",
+                    "isCorrect": false
+                },
+                {
+                    "text": "Depends on platform",
+                    "isCorrect": false
+                }
+            ]
+        }
+    ]
+}

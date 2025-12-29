@@ -1,0 +1,12 @@
+{
+    "assessmentId": 8,
+    "fileUrl": "http://test.com/file.pdf",
+    "content": "Test submission content",
+    "answers": [
+        {
+            "questionId": 13,
+            "selectedOptionId": 36,
+            "answerText": "4 bytes"
+        }
+    ]
+}
